@@ -1,0 +1,19 @@
+:root{ --bg:#071726; --card:#0d1622; --accent:#06b6d4; --accent2:#7c3aed; --muted:#a6b0bf; }
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Arial;background:linear-gradient(180deg,#041423,#07233a);color:#e9f8fb;display:flex;align-items:center;justify-content:center;height:100vh;margin:0}
+.card{width:100%;max-width:520px;padding:18px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);text-align:center;box-shadow:0 8px 30px rgba(0,0,0,0.6)}
+h1{margin:0 0 12px}
+.panel{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px;margin:10px 0}
+.level-buttons{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+.lvl{padding:8px 10px;border-radius:8px;border:0;background:linear-gradient(90deg,var(--accent2),var(--accent));cursor:pointer;color:#012026}
+.input-row{display:flex;gap:8px;margin-top:10px}
+#guess{flex:1;padding:10px;border-radius:8px;border:0;outline:none}
+.btn{padding:8px 10px;border-radius:8px;border:0;background:linear-gradient(90deg,var(--accent2),var(--accent));color:#012026;cursor:pointer}
+.btn.small{padding:6px 8px;font-size:13px}
+.btn.muted{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+.btn.outline{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+.controls-row{display:flex;gap:8px;justify-content:center;margin-top:8px}
+.feedback{margin-top:12px;font-weight:600}
+.status{color:var(--muted);margin-top:6px}
+.scoreboard{display:flex;align-items:center;justify-content:space-between}
+.best{color:var(--muted);font-size:14px}

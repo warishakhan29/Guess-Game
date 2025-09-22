@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Guess Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="center card">
+    <h1>🎯 GuessMaster </h1>
+
+    <div class="panel levels">
+      <label>Choose level:</label>
+      <div class="level-buttons">
+        <button class="lvl" data-range="10" data-attempts="5">Easy (1–10)</button>
+        <button class="lvl" data-range="50" data-attempts="6">Medium (1–50)</button>
+        <button class="lvl" data-range="200" data-attempts="8">Hard (1–200)</button>
+      </div>
+    </div>
+
+    <div id="play" class="play hidden panel">
+      <p id="desc" class="desc"></p>
+      <div class="input-row">
+        <input id="guess" type="number" placeholder="Enter your guess" />
+        <button id="check" class="btn">Check</button>
+      </div>
+      <div class="controls-row">
+        <button id="hintBtn" class="btn muted small">Hint</button>
+        <button id="reset" class="btn outline small">Reset</button>
+      </div>
+      <p id="feedback" class="feedback"></p>
+      <p id="status" class="status"></p>
+    </div>
+
+    <div class="panel scoreboard">
+      <h3>Scoreboard</h3>
+      <div id="best" class="best">No games yet</div>
+      <button id="clearScores" class="btn small outline">Clear Scores</button>
+    </div>
+<footer class="footer">Made by Warisha khan</footer>
+  </main>
+<script src="./index.js"></script>
+</body>
+</html>
